@@ -34,3 +34,4 @@ int minimumAverageDifference(int* nums, int numsSize) {
 
     return result;
 }
+
